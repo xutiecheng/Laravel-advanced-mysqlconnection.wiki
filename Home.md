@@ -1,6 +1,6 @@
 ### Usage
 
-In AppServiceProvider::boot(), add following code
+In AppServiceProvider::boot(), add code
 
 ```
 DB::listen(function (AsgardQueryExecuted $query) {
